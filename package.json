@@ -1,0 +1,17 @@
+{
+  "name": "bot-insanity",
+  "version": "1.0.0",
+  "description": "Bot Discord com funcionalidades básicas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["discord", "bot", "discord.js"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
